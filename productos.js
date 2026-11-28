@@ -1174,7 +1174,7 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "corazon": "Jazmín · Notas marinas",
 "fondo": "Ámbar · Ámbar gris",
 "img": "img/hawas-fire.webp",
-"dianoche": 0.3
+"dianoche": 0.5
 },
 {
 "id": "hawas-ice",
