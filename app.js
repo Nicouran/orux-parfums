@@ -18,6 +18,11 @@ var CONFIG = {
     { id: 'sets', label: 'Sets' }
   ];
   var GEN = { H: 'Para él', M: 'Para ella', U: 'Unisex' };
+  function dnTxt(v) { return v < 0.35 ? 'Más de día' : (v > 0.65 ? 'Más de noche' : 'De día y de noche'); }
+  function dnBar(p) {
+    if (p.dianoche == null) return '';
+    return '<div class="dn" role="img" aria-label="' + dnTxt(p.dianoche) + '"><div class="l"><span>Día</span><span>Noche</span></div><div class="t"><i style="left:' + Math.round(p.dianoche * 100) + '%"></i></div></div>';
+  }
   var state = { cat: '', q: '', gen: '', oc: '', casa: '', ord: '' };
   var $ = function (s) { return document.querySelector(s); };
   var WA_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"></path><path d="M9 8.5c.3 2.8 2.7 5.3 5.5 5.6l1-1.4-1.8-.9-.8.8c-.9-.4-1.8-1.3-2.2-2.2l.8-.8-.9-1.8z"></path></svg>';
@@ -91,7 +96,7 @@ var CONFIG = {
       '<div class="ph"><img loading="lazy" src="' + p.img + '" alt="' + esc(p.nombre + ' de ' + p.casa) + '" width="800" height="1000"></div>' +
       '<div class="bd"><div class="casa">' + esc(p.casa) + (sub ? ' · ' + esc(sub) : '') + '</div>' +
       '<div class="gen gen-' + p.genero + '">' + GEN[p.genero] + '</div>' +
-      '<h3>' + esc(p.nombre) + '</h3><div class="notas">' + esc(notas(p)) + '</div>' +
+      '<h3>' + esc(p.nombre) + '</h3>' + dnBar(p) + '<div class="notas">' + esc(notas(p)) + '</div>' +
       '<div class="pie"><span class="precio">' + cop(p.precio) + '</span><span class="mini">' + esc(mini) + '</span></div>' +
       '<span class="btn btn-p lq">' + WA_ICON + 'Lo quiero</span></div></article>';
   }
@@ -129,6 +134,7 @@ var CONFIG = {
       '<div class="ph"><button class="close" aria-label="Cerrar" id="cls"><svg width="18" height="18" viewBox="0 0 24 24" stroke="#141414" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg></button><img src="' + p.img + '" alt="' + esc(p.nombre) + '"></div>' +
       '<div class="bd"><div class="eyebrow">' + esc(p.casa) + '</div><h2 id="mTitle">' + esc(p.nombre) + '</h2>' +
       '<div class="tipo">' + esc(p.tipo) + (p.ml ? ' · ' + p.ml + ' ml' : '') + ' · ' + GEN[p.genero] + '</div>' +
+      (p.dianoche != null ? '<div class="label" style="margin-top:16px">' + dnTxt(p.dianoche) + '</div>' + dnBar(p).replace('class="dn"', 'class="dn dn-lg"') : '') +
       '<hr class="filete">' +
       (p.incluye ? '<div class="label" style="margin-top:0">Incluye</div><ul class="incluye">' + p.incluye.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>' : '') +
       '<div class="label"' + (p.incluye ? '' : ' style="margin-top:0"') + '>Notas</div>' + notesHtml +

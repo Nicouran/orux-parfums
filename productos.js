@@ -21,7 +21,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña · Cardamomo · Pimienta negra",
 "corazon": "Tabaco · Lavanda · Café",
 "fondo": "Vainilla · Ámbar · Maderas",
-"img": "img/jasoor.webp"
+"img": "img/jasoor.webp",
+"dianoche": 0.74
 },
 {
 "id": "asad",
@@ -44,7 +45,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pimienta negra · Piña · Tabaco",
 "corazon": "Café · Iris · Pachulí",
 "fondo": "Vainilla · Ámbar · Maderas secas · Benjuí",
-"img": "img/asad.webp"
+"img": "img/asad.webp",
+"dianoche": 0.84
 },
 {
 "id": "yara-candy",
@@ -67,7 +69,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mandarina verde · Grosella negra",
 "corazon": "Caramelo de fresa · Gardenia",
 "fondo": "Sándalo · Vainilla · Almizcle · Ámbar",
-"img": "img/yara-candy.webp"
+"img": "img/yara-candy.webp",
+"dianoche": 0.32
 },
 {
 "id": "yara-moi",
@@ -90,7 +93,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Durazno · Jazmín",
 "corazon": "Caramelo · Flor blanca · Pachulí",
 "fondo": "Vainilla · Almizcle · Sándalo",
-"img": "img/yara-moi.webp"
+"img": "img/yara-moi.webp",
+"dianoche": 0.4
 },
 {
 "id": "yara-elixir",
@@ -113,7 +117,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Fresa · Grosella negra",
 "corazon": "Jazmín · Azahar",
 "fondo": "Vainilla · Caramelo · Ámbar",
-"img": "img/yara-elixir.webp"
+"img": "img/yara-elixir.webp",
+"dianoche": 0.42
 },
 {
 "id": "her-confession",
@@ -136,7 +141,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Canela · Acorde Mystikal",
 "corazon": "Jazmín · Nardo · Incienso · Mahonlal",
 "fondo": "Haba tonka · Almizcle · Vainilla",
-"img": "img/her-confession.webp"
+"img": "img/her-confession.webp",
+"dianoche": 0.8
 },
 {
 "id": "victoria",
@@ -159,7 +165,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Limón · Mandarina",
 "corazon": "Rosa blanca · Jazmín · Ylang ylang",
 "fondo": "Vainilla · Almizcle · Ámbar",
-"img": "img/victoria.webp"
+"img": "img/victoria.webp",
+"dianoche": 0.45
 },
 {
 "id": "noble-blush",
@@ -182,7 +189,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Leche · Rosa",
 "corazon": "Merengue · Almendra",
 "fondo": "Vainilla · Sándalo · Almizcle",
-"img": "img/noble-blush.webp"
+"img": "img/noble-blush.webp",
+"dianoche": 0.55
 },
 {
 "id": "rave-now-white",
@@ -205,7 +213,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Toronja",
 "corazon": "Manzana verde · Pachulí",
 "fondo": "Almizcle · Cashmeran · Ámbar",
-"img": "img/rave-now-white.webp"
+"img": "img/rave-now-white.webp",
+"dianoche": 0.2
 },
 {
 "id": "badee-al-oud-oud-for-glory",
@@ -228,7 +237,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Oud · Azafrán · Nuez moscada",
 "corazon": "Pachulí · Maderas · Ámbar",
 "fondo": "Oud · Cuero · Almizcle",
-"img": "img/badee-al-oud-oud-for-glory.webp"
+"img": "img/badee-al-oud-oud-for-glory.webp",
+"dianoche": 0.88
 },
 {
 "id": "badee-al-oud-amethyst",
@@ -251,7 +261,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pimienta rosa · Bergamota · Rosa",
 "corazon": "Rosa · Jazmín · Oud",
 "fondo": "Vainilla · Ámbar · Almizcle",
-"img": "img/badee-al-oud-amethyst.webp"
+"img": "img/badee-al-oud-amethyst.webp",
+"dianoche": 0.7
 },
 {
 "id": "al-qiam-gold",
@@ -274,7 +285,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Frambuesa",
 "corazon": "Cuero · Pachulí",
 "fondo": "Oud · Ámbar · Madera de guayaco · Vetiver",
-"img": "img/al-qiam-gold.webp"
+"img": "img/al-qiam-gold.webp",
+"dianoche": 0.82
 },
 {
 "id": "pride-art-of-universe",
@@ -297,7 +309,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Mandarina · Menta · Jengibre",
 "corazon": "Flor de azahar · Pera",
 "fondo": "Almizcle · Cedro · Ámbar",
-"img": "img/pride-art-of-universe.webp"
+"img": "img/pride-art-of-universe.webp",
+"dianoche": 0.22
 },
 {
 "id": "pride-vintage-radio",
@@ -320,7 +333,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Salvia · Bergamota",
 "corazon": "Ciruela · Palo santo · Pimienta negra",
 "fondo": "Sándalo · Maderas ambaradas",
-"img": "img/pride-vintage-radio.webp"
+"img": "img/pride-vintage-radio.webp",
+"dianoche": 0.72
 },
 {
 "id": "shaheen-gold",
@@ -343,7 +357,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña · Caramelo · Lavanda",
 "corazon": "Higo",
 "fondo": "Vainilla",
-"img": "img/shaheen-gold.webp"
+"img": "img/shaheen-gold.webp",
+"dianoche": 0.58
 },
 {
 "id": "atlas",
@@ -366,7 +381,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Notas marinas · Sal · Limón",
 "corazon": "Davana · Iris",
 "fondo": "Ámbar gris · Musgo de roble · Sándalo",
-"img": "img/atlas.webp"
+"img": "img/atlas.webp",
+"dianoche": 0.12
 },
 {
 "id": "the-kingdom",
@@ -389,7 +405,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Menta · Salvia",
 "corazon": "Vainilla · Tabaco · Azahar",
 "fondo": "Tonka · Benjuí · Láudano",
-"img": "img/the-kingdom.webp"
+"img": "img/the-kingdom.webp",
+"dianoche": 0.8
 },
 {
 "id": "nitro-red-intensely",
@@ -412,7 +429,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Manzana · Durazno · Melón",
 "corazon": "Sándalo",
 "fondo": "Ámbar",
-"img": "img/nitro-red-intensely.webp"
+"img": "img/nitro-red-intensely.webp",
+"dianoche": 0.48
 },
 {
 "id": "vulcan-feu",
@@ -435,7 +453,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mango · Limón · Jengibre",
 "corazon": "Ruibarbo · Pimienta rosa",
 "fondo": "Ámbar",
-"img": "img/vulcan-feu.webp"
+"img": "img/vulcan-feu.webp",
+"dianoche": 0.3
 },
 {
 "id": "liquid-brun",
@@ -458,7 +477,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Canela · Flor de azahar",
 "corazon": "Cardamomo · Vainilla · Praliné",
 "fondo": "Haba tonka · Ámbar · Almizcle",
-"img": "img/liquid-brun.webp"
+"img": "img/liquid-brun.webp",
+"dianoche": 0.72
 },
 {
 "id": "9pm",
@@ -481,7 +501,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Manzana · Canela · Lavanda silvestre · Bergamota",
 "corazon": "Azahar · Lirio de los valles",
 "fondo": "Vainilla · Haba tonka · Ámbar · Pachulí",
-"img": "img/9pm.webp"
+"img": "img/9pm.webp",
+"dianoche": 0.78
 },
 {
 "id": "9pm-elixir",
@@ -504,7 +525,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cardamomo · Nuez moscada · Elemí",
 "corazon": "Pimienta de Jamaica · Cuero · Lavanda",
 "fondo": "Vainilla · Pachulí · Láudano · Jara",
-"img": "img/9pm-elixir.webp"
+"img": "img/9pm-elixir.webp",
+"dianoche": 0.87
 },
 {
 "id": "9am-dive",
@@ -527,7 +549,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Limón · Pimienta rosa · Menta",
 "corazon": "Manzana · Incienso · Cedro",
 "fondo": "Pachulí · Jengibre · Sándalo",
-"img": "img/9am-dive.webp"
+"img": "img/9am-dive.webp",
+"dianoche": 0.22
 },
 {
 "id": "odyssey-marshmallow-gourmand",
@@ -550,7 +573,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Coco · Fresa · Malvavisco",
 "corazon": "Vainilla · Ámbar",
 "fondo": "Crema batida · Marshmallow",
-"img": "img/odyssey-marshmallow-gourmand.webp"
+"img": "img/odyssey-marshmallow-gourmand.webp",
+"dianoche": 0.42
 },
 {
 "id": "odyssey-mandarin-sky-elixir",
@@ -573,7 +597,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mandarina · Cítricos · Especias",
 "corazon": "Caramelo · Flor de azahar · Especiado cálido",
 "fondo": "Vainilla · Ámbar · Maderas",
-"img": "img/odyssey-mandarin-sky-elixir.webp"
+"img": "img/odyssey-mandarin-sky-elixir.webp",
+"dianoche": 0.52
 },
 {
 "id": "odyssey-bahamas",
@@ -596,7 +621,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mango · Frutas tropicales · Cítricos",
 "corazon": "Jengibre · Notas aromáticas · Acordes frutales",
 "fondo": "Almizcle · Ámbar · Maderas suaves",
-"img": "img/odyssey-bahamas.webp"
+"img": "img/odyssey-bahamas.webp",
+"dianoche": 0.18
 },
 {
 "id": "odyssey-go-mango",
@@ -619,7 +645,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mango · Frutas tropicales · Cítricos",
 "corazon": "Notas dulces · Flores suaves · Acordes exóticos",
 "fondo": "Vainilla · Almizcle · Ámbar",
-"img": "img/odyssey-go-mango.webp"
+"img": "img/odyssey-go-mango.webp",
+"dianoche": 0.25
 },
 {
 "id": "odyssey-candee",
@@ -642,7 +669,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Fresa · Frambuesa · Durazno",
 "corazon": "Caramelo · Maracuyá · Jazmín",
 "fondo": "Almizcle · Pachulí · Ámbar",
-"img": "img/odyssey-candee.webp"
+"img": "img/odyssey-candee.webp",
+"dianoche": 0.38
 },
 {
 "id": "odyssey-aqua",
@@ -665,7 +693,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Naranja · Toronja · Artemisa",
 "corazon": "Menta · Lavanda",
 "fondo": "Ambroxan · Pachulí · Ciprés",
-"img": "img/odyssey-aqua.webp"
+"img": "img/odyssey-aqua.webp",
+"dianoche": 0.2
 },
 {
 "id": "club-de-nuit-maleka",
@@ -688,7 +717,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lichi · Bergamota · Pimienta rosa",
 "corazon": "Iris",
 "fondo": "Praliné · Ambroxan · Sándalo",
-"img": "img/club-de-nuit-maleka.webp"
+"img": "img/club-de-nuit-maleka.webp",
+"dianoche": 0.63
 },
 {
 "id": "club-de-nuit-untold",
@@ -711,7 +741,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Jazmín",
 "corazon": "Amberwood · Ámbar gris",
 "fondo": "Resina de abeto · Cedro",
-"img": "img/club-de-nuit-untold.webp"
+"img": "img/club-de-nuit-untold.webp",
+"dianoche": 0.68
 },
 {
 "id": "club-de-nuit-bling",
@@ -734,7 +765,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cítricos",
 "corazon": "Floral",
 "fondo": "Vainilla · Amaderado",
-"img": "img/club-de-nuit-bling.webp"
+"img": "img/club-de-nuit-bling.webp",
+"dianoche": 0.58
 },
 {
 "id": "club-de-nuit-intense-man",
@@ -757,7 +789,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Limón · Piña · Grosella negra",
 "corazon": "Abedul · Jazmín · Rosa",
 "fondo": "Ámbar gris · Almizcle · Vainilla",
-"img": "img/club-de-nuit-intense-man.webp"
+"img": "img/club-de-nuit-intense-man.webp",
+"dianoche": 0.66
 },
 {
 "id": "beach-party",
@@ -780,7 +813,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Frutal · Pomelo · Guayaba",
 "corazon": "Melocotón",
 "fondo": "Almizcle",
-"img": "img/beach-party.webp"
+"img": "img/beach-party.webp",
+"dianoche": 0.15
 },
 {
 "id": "yum-yum",
@@ -803,7 +837,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cereza · Frutos rojos · Naranja",
 "corazon": "Vainilla · Flores blancas · Rosa",
 "fondo": "Almizcle · Ámbar",
-"img": "img/yum-yum.webp"
+"img": "img/yum-yum.webp",
+"dianoche": 0.4
 },
 {
 "id": "jean-lowe-azure",
@@ -826,7 +861,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Mandarina",
 "corazon": "Naranja",
 "fondo": "Jengibre · Ámbar gris",
-"img": "img/jean-lowe-azure.webp"
+"img": "img/jean-lowe-azure.webp",
+"dianoche": 0.15
 },
 {
 "id": "amber-oud-gold-edition",
@@ -849,7 +885,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Notas verdes",
 "corazon": "Melón · Piña · Ámbar · Acorde gourmand",
 "fondo": "Vainilla · Almizcle · Notas amaderadas",
-"img": "img/amber-oud-gold-edition.webp"
+"img": "img/amber-oud-gold-edition.webp",
+"dianoche": 0.55
 },
 {
 "id": "amber-oud-future-dubai",
@@ -872,7 +909,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Afrutado · Floral blanco · Cítrico",
 "corazon": "Amaderado · Floral · Almizclado",
 "fondo": "Ámbar · Oud · Almizcle",
-"img": "img/amber-oud-future-dubai.webp"
+"img": "img/amber-oud-future-dubai.webp",
+"dianoche": 0.63
 },
 {
 "id": "amber-oud-dubai-night",
@@ -895,7 +933,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Bergamota · Oud",
 "corazon": "Rosa · Haba tonka · Especiado",
 "fondo": "Amaderado · Ámbar · Almizcle",
-"img": "img/amber-oud-dubai-night.webp"
+"img": "img/amber-oud-dubai-night.webp",
+"dianoche": 0.87
 },
 {
 "id": "rey-de-reyes",
@@ -918,7 +957,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Cardamomo · Lavanda",
 "corazon": "Pachulí · Especias",
 "fondo": "Sándalo · Ámbar · Maderas nobles",
-"img": "img/rey-de-reyes.webp"
+"img": "img/rey-de-reyes.webp",
+"dianoche": 0.6
 },
 {
 "id": "king",
@@ -941,7 +981,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Té negro · Higo · Romero",
 "corazon": "Ambreta · Pimienta negra · Ciprés",
 "fondo": "Cedro · Pachulí · Vetiver",
-"img": "img/king.webp"
+"img": "img/king.webp",
+"dianoche": 0.45
 },
 {
 "id": "hawas-tropical",
@@ -964,7 +1005,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Coco · Higo · Jengibre",
 "corazon": "Menta · Tonka · Aromático",
 "fondo": "Ámbar",
-"img": "img/hawas-tropical.webp"
+"img": "img/hawas-tropical.webp",
+"dianoche": 0.22
 },
 {
 "id": "hawas-atlantis",
@@ -987,7 +1029,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Canela · Limón · Manzana",
 "corazon": "Ciruela · Aromático",
 "fondo": "Ámbar",
-"img": "img/hawas-atlantis.webp"
+"img": "img/hawas-atlantis.webp",
+"dianoche": 0.36
 },
 {
 "id": "hawas-chrome",
@@ -1010,7 +1053,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Durazno · Naranja dulce · Frutas amarillas",
 "corazon": "Maracuyá · Mango · Notas acuáticas",
 "fondo": "Almizcle · Ámbar · Vainilla",
-"img": "img/hawas-chrome.webp"
+"img": "img/hawas-chrome.webp",
+"dianoche": 0.28
 },
 {
 "id": "hawas-elixir",
@@ -1033,7 +1077,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Menta · Bergamota · Abrótano",
 "corazon": "Chocolate oscuro · Lavanda · Benjuí",
 "fondo": "Vainilla · Haba tonka · Almizcle blanco",
-"img": "img/hawas-elixir.webp"
+"img": "img/hawas-elixir.webp",
+"dianoche": 0.81
 },
 {
 "id": "hawas-london",
@@ -1056,7 +1101,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Pimienta rosa · Pera",
 "corazon": "Rosa · Incienso · Flores blancas",
 "fondo": "Maderas rubias · Ámbar · Vainilla",
-"img": "img/hawas-london.webp"
+"img": "img/hawas-london.webp",
+"dianoche": 0.66
 },
 {
 "id": "hawas-malibu",
@@ -1079,7 +1125,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña · Naranja · Toronja",
 "corazon": "Lavanda · Raíz de lirio · Ámbar",
 "fondo": "Haba tonka · Almizcle · Pachulí · Cachemira",
-"img": "img/hawas-malibu.webp"
+"img": "img/hawas-malibu.webp",
+"dianoche": 0.3
 },
 {
 "id": "hawas-for-him",
@@ -1102,7 +1149,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Manzana · Bergamota · Limón",
 "corazon": "Canela · Lavanda · Cardamomo",
 "fondo": "Ámbar · Maderas · Almizcle",
-"img": "img/hawas-for-him.webp"
+"img": "img/hawas-for-him.webp",
+"dianoche": 0.4
 },
 {
 "id": "hawas-fire",
@@ -1125,7 +1173,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Salvia",
 "corazon": "Jazmín · Notas marinas",
 "fondo": "Ámbar · Ámbar gris",
-"img": "img/hawas-fire.webp"
+"img": "img/hawas-fire.webp",
+"dianoche": 0.3
 },
 {
 "id": "hawas-ice",
@@ -1148,7 +1197,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Manzana escarchada · Bergamota · Limón",
 "corazon": "Notas marinas · Acorde helado · Cardamomo",
 "fondo": "Ámbar · Musgo · Almizcle",
-"img": "img/hawas-ice.webp"
+"img": "img/hawas-ice.webp",
+"dianoche": 0.18
 },
 {
 "id": "amber-rouge",
@@ -1171,7 +1221,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Jazmín",
 "corazon": "Maderas ambaradas · Ámbar gris",
 "fondo": "Cedro · Resina de abeto",
-"img": "img/amber-rouge.webp"
+"img": "img/amber-rouge.webp",
+"dianoche": 0.8
 },
 {
 "id": "marshmallow-blush",
@@ -1194,7 +1245,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Fresa · Frambuesa · Limón",
 "corazon": "Crema · Ambroxan · Azahar",
 "fondo": "Malvavisco · Vainilla · Almizcle",
-"img": "img/marshmallow-blush.webp"
+"img": "img/marshmallow-blush.webp",
+"dianoche": 0.4
 },
 {
 "id": "freeze-in-flames",
@@ -1217,7 +1269,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Frambuesa · Menta · Manzana roja",
 "corazon": "Té · Lavanda · Salvia",
 "fondo": "Almizcle · Cedro",
-"img": "img/freeze-in-flames.webp"
+"img": "img/freeze-in-flames.webp",
+"dianoche": 0.36
 },
 {
 "id": "you-are-my-fire",
@@ -1240,7 +1293,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mora · Fresa",
 "corazon": "Frambuesa",
 "fondo": "Tonka · Vainilla negra",
-"img": "img/you-are-my-fire.webp"
+"img": "img/you-are-my-fire.webp",
+"dianoche": 0.75
 },
 {
 "id": "double-bonus",
@@ -1263,7 +1317,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota de Calabria · Naranja siciliana · Mandarina",
 "corazon": "Neroli de Túnez · Cardamomo · Nuez moscada · Pimienta rosa · Pimienta negra",
 "fondo": "Vetiver",
-"img": "img/double-bonus.webp"
+"img": "img/double-bonus.webp",
+"dianoche": 0.35
 },
 {
 "id": "jackpot",
@@ -1286,7 +1341,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cítricos · Bergamota",
 "corazon": "Notas afrutadas · Notas dulces",
 "fondo": "Almizcle · Ámbar · Vainilla",
-"img": "img/jackpot.webp"
+"img": "img/jackpot.webp",
+"dianoche": 0.5
 },
 {
 "id": "full-house",
@@ -1309,7 +1365,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Naranja siciliana · Cidra · Bergamota",
 "corazon": "Neroli de Túnez · Jengibre · Canela de Ceilán",
 "fondo": "Té negro · Guayaco · Olíbano · Ambroxan",
-"img": "img/full-house.webp"
+"img": "img/full-house.webp",
+"dianoche": 0.46
 },
 {
 "id": "all-in",
@@ -1332,7 +1389,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Naranja sanguina · Mandarina sanguina · Lima · Limón · Bergamota",
 "corazon": "Flor de tiaré",
 "fondo": "Almizcle · Sándalo · Notas empolvadas",
-"img": "img/all-in.webp"
+"img": "img/all-in.webp",
+"dianoche": 0.2
 },
 {
 "id": "il-erotique",
@@ -1355,7 +1413,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pera · Bergamota · Jazmín",
 "corazon": "Pachulí · Floral blanco · Rosa",
 "fondo": "Almizcle · Ámbar · Amaderado",
-"img": "img/il-erotique.webp"
+"img": "img/il-erotique.webp",
+"dianoche": 0.68
 },
 {
 "id": "il-roso",
@@ -1378,7 +1437,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Rosa · Jazmín",
 "corazon": "Rosa · Vainilla · Vetiver",
 "fondo": "Almizcle · Ámbar · Amaderado",
-"img": "img/il-roso.webp"
+"img": "img/il-roso.webp",
+"dianoche": 0.55
 },
 {
 "id": "il-orgasme",
@@ -1401,7 +1461,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pomelo · Bergamota · Naranja · Grosella negra",
 "corazon": "Café · Jazmín · Rosa · Cuero",
 "fondo": "Vainilla · Caramelo · Pachulí · Ámbar · Vetiver · Tabaco",
-"img": "img/il-orgasme.webp"
+"img": "img/il-orgasme.webp",
+"dianoche": 0.86
 },
 {
 "id": "il-dolce",
@@ -1424,7 +1485,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Limón · Naranja",
 "corazon": "Flores blancas · Ámbar",
 "fondo": "Vainilla · Almizcle · Maderas",
-"img": "img/il-dolce.webp"
+"img": "img/il-dolce.webp",
+"dianoche": 0.3
 },
 {
 "id": "il-bordeaux",
@@ -1447,7 +1509,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Coco · Durazno · Rosa",
 "corazon": "Vainilla · Pachulí · Maderas",
 "fondo": "Ámbar · Almizcle · Cedro",
-"img": "img/il-bordeaux.webp"
+"img": "img/il-bordeaux.webp",
+"dianoche": 0.6
 },
 {
 "id": "il-navissi",
@@ -1470,7 +1533,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Frambuesa · Maracuyá · Violeta",
 "corazon": "Rosa · Cuero · Jazmín",
 "fondo": "Vainilla · Ámbar · Almizcle",
-"img": "img/il-navissi.webp"
+"img": "img/il-navissi.webp",
+"dianoche": 0.66
 },
 {
 "id": "il-ru",
@@ -1493,7 +1557,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Manzana · Piña · Ron",
 "corazon": "Vainilla · Especias",
 "fondo": "Musgo · Maderas · Ámbar",
-"img": "img/il-ru.webp"
+"img": "img/il-ru.webp",
+"dianoche": 0.56
 },
 {
 "id": "il-oomph",
@@ -1516,7 +1581,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña · Manzana · Ciruela · Fresa",
 "corazon": "Iris · Jazmín · Rosa",
 "fondo": "Almizcle · Cedro · Sándalo · Pachulí",
-"img": "img/il-oomph.webp"
+"img": "img/il-oomph.webp",
+"dianoche": 0.38
 },
 {
 "id": "il-kakuno",
@@ -1539,7 +1605,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Frutos rojos · Caramelo · Azafrán",
 "corazon": "Cuero · Frutal",
 "fondo": "Oud · Ámbar · Amaderado",
-"img": "img/il-kakuno.webp"
+"img": "img/il-kakuno.webp",
+"dianoche": 0.82
 },
 {
 "id": "il-arte",
@@ -1562,7 +1629,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Flor de azahar · Jazmín · Ámbar",
 "corazon": "Haba tonka · Floral",
 "fondo": "Almizcle · Maderas · Especiado",
-"img": "img/il-arte.webp"
+"img": "img/il-arte.webp",
+"dianoche": 0.48
 },
 {
 "id": "il-ego",
@@ -1585,7 +1653,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cardamomo · Eucalipto · Bergamota",
 "corazon": "Iris · Incienso · Violeta · Ámbar",
 "fondo": "Sándalo · Almizcle · Vetiver · Tabaco",
-"img": "img/il-ego.webp"
+"img": "img/il-ego.webp",
+"dianoche": 0.64
 },
 {
 "id": "il-bee",
@@ -1608,7 +1677,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cuero · Azafrán · Ruibarbo",
 "corazon": "Jazmín · Pachulí · Rosa · Geranio · Pimienta negra",
 "fondo": "Ámbar · Madera de oud · Vainilla · Haba tonka",
-"img": "img/il-bee.webp"
+"img": "img/il-bee.webp",
+"dianoche": 0.84
 },
 {
 "id": "il-mexico",
@@ -1631,7 +1701,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mandarina · Notas verdes",
 "corazon": "Violeta · Jazmín · Iris · Rosa · Jacinto",
 "fondo": "Pachulí · Vetiver · Ámbar · Almizcle blanco",
-"img": "img/il-mexico.webp"
+"img": "img/il-mexico.webp",
+"dianoche": 0.36
 },
 {
 "id": "il-femme",
@@ -1654,7 +1725,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Maracuyá · Rosa · Nuez moscada · Canela",
 "corazon": "Bálsamo de Gurjum · Madera de gaiac · Madera de cachemira",
 "fondo": "Sándalo · Tabaco · Almizcle · Cumarina · Vainilla · Ládano",
-"img": "img/il-femme.webp"
+"img": "img/il-femme.webp",
+"dianoche": 0.77
 },
 {
 "id": "sicilienne-mafia",
@@ -1677,7 +1749,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota de Calabria · Limón siciliano",
 "corazon": "Neroli · Mirto",
 "fondo": "Vetiver · Tabaco rubio",
-"img": "img/sicilienne-mafia.webp"
+"img": "img/sicilienne-mafia.webp",
+"dianoche": 0.28
 },
 {
 "id": "abundance-infinite",
@@ -1700,7 +1773,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Nuez moscada · Bergamota",
 "corazon": "Ámbar · Madera de oud · Especias",
 "fondo": "Almizcle · Madera de sándalo · Madera de cedro",
-"img": "img/abundance-infinite.webp"
+"img": "img/abundance-infinite.webp",
+"dianoche": 0.8
 },
 {
 "id": "amore-di-venezia",
@@ -1723,7 +1797,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cítricos italianos · Bergamota · Mandarina",
 "corazon": "Oud · Ámbar · Especias",
 "fondo": "Almizcle · Madera de sándalo · Vainilla",
-"img": "img/amore-di-venezia.webp"
+"img": "img/amore-di-venezia.webp",
+"dianoche": 0.66
 },
 {
 "id": "aqua-de-paris",
@@ -1746,7 +1821,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Limón · Mandarina",
 "corazon": "Lavanda · Romero · Jazmín",
 "fondo": "Maderas · Musgo · Ámbar",
-"img": "img/aqua-de-paris.webp"
+"img": "img/aqua-de-paris.webp",
+"dianoche": 0.14
 },
 {
 "id": "beso-dragon",
@@ -1769,7 +1845,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Cardamomo · Pimienta negra",
 "corazon": "Cuero · Haba tonka · Canela",
 "fondo": "Ámbar · Maderas · Pachulí",
-"img": "img/beso-dragon.webp"
+"img": "img/beso-dragon.webp",
+"dianoche": 0.78
 },
 {
 "id": "moleculaire",
@@ -1792,7 +1869,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Limón · Mandarina",
 "corazon": "Lavanda · Notas aromáticas · Jazmín",
 "fondo": "Ambroxan · Almizcle · Maderas",
-"img": "img/moleculaire.webp"
+"img": "img/moleculaire.webp",
+"dianoche": 0.23
 },
 {
 "id": "majestic",
@@ -1815,7 +1893,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Pimienta rosa · Cardamomo",
 "corazon": "Notas verdes · Lavanda · Geranio",
 "fondo": "Madera de cedro · Pachulí · Ámbar",
-"img": "img/majestic.webp"
+"img": "img/majestic.webp",
+"dianoche": 0.34
 },
 {
 "id": "king-tutankhamun",
@@ -1838,7 +1917,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Especias · Notas aromáticas · Cítricos",
 "corazon": "Ámbar · Cuero · Notas florales",
 "fondo": "Amaderado · Almizcle · Resinas",
-"img": "img/king-tutankhamun.webp"
+"img": "img/king-tutankhamun.webp",
+"dianoche": 0.8
 },
 {
 "id": "l-ange-santorin",
@@ -1861,7 +1941,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cítricos · Bergamota · Notas marinas",
 "corazon": "Lavanda · Notas aromáticas · Geranio",
 "fondo": "Ámbar · Maderas · Almizcle",
-"img": "img/l-ange-santorin.webp"
+"img": "img/l-ange-santorin.webp",
+"dianoche": 0.16
 },
 {
 "id": "spirit-d-amour",
@@ -1884,7 +1965,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Flor de almizcle · Ámbar · Pimienta negra",
 "corazon": "Naranja · Bergamota · Limón de Amalfi",
 "fondo": "Vainilla · Haba tonka · Sándalo · Madera de oud · Musgo · Lavanda",
-"img": "img/spirit-d-amour.webp"
+"img": "img/spirit-d-amour.webp",
+"dianoche": 0.7
 },
 {
 "id": "banana-kong",
@@ -1907,7 +1989,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Oud",
 "corazon": "Ámbar",
 "fondo": "Banano",
-"img": "img/banana-kong.webp"
+"img": "img/banana-kong.webp",
+"dianoche": 0.58
 },
 {
 "id": "millionaire",
@@ -1930,7 +2013,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Naranja siciliana · Bergamota de Calabria · Limón siciliano",
 "corazon": "Notas afrutadas",
 "fondo": "Almizcle blanco · Vainilla de Madagascar · Ámbar",
-"img": "img/millionaire.webp"
+"img": "img/millionaire.webp",
+"dianoche": 0.44
 },
 {
 "id": "royal-amber",
@@ -1953,7 +2037,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Jazmín · Azafrán · Notas afrutadas · Sal marina",
 "corazon": "Amberwood · Ámbar gris · Limón siciliano · Bergamota · Iris · Mandarina",
 "fondo": "Resinas marinas · Almizcle · Cedro",
-"img": "img/royal-amber.webp"
+"img": "img/royal-amber.webp",
+"dianoche": 0.47
 },
 {
 "id": "alma-del-mar",
@@ -1976,7 +2061,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Menta · Aire de montaña · Coñac",
 "corazon": "Romero · Lavanda · Café · Cuero",
 "fondo": "Musgo · Ámbar · Vetiver",
-"img": "img/alma-del-mar.webp"
+"img": "img/alma-del-mar.webp",
+"dianoche": 0.42
 },
 {
 "id": "octans",
@@ -1999,7 +2085,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azahar · Limón",
 "corazon": "Especias · Ámbar",
 "fondo": "Almizcle · Maderas",
-"img": "img/octans.webp"
+"img": "img/octans.webp",
+"dianoche": 0.3
 },
 {
 "id": "karpos",
@@ -2022,7 +2109,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mango · Lima ácida · Jengibre · Frutos rojos",
 "corazon": "Maderas · Cumarina · Jazmín",
 "fondo": "Almizcle · Madera de oud · Ámbar · Cipriol",
-"img": "img/karpos.webp"
+"img": "img/karpos.webp",
+"dianoche": 0.32
 },
 {
 "id": "vega",
@@ -2045,7 +2133,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Frambuesa · Lichi",
 "corazon": "Rosa de Damasco",
 "fondo": "Akigalawood · Benjuí",
-"img": "img/vega.webp"
+"img": "img/vega.webp",
+"dianoche": 0.62
 },
 {
 "id": "abyss",
@@ -2068,7 +2157,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Manzana · Pomelo · Menta",
 "corazon": "Gálbano · Jazmín · Cardamomo",
 "fondo": "Ámbar · Cedro · Musgo",
-"img": "img/abyss.webp"
+"img": "img/abyss.webp",
+"dianoche": 0.26
 },
 {
 "id": "by-drew",
@@ -2091,7 +2181,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Limón · Rosa · Cipriol",
 "corazon": "Nota ozónica · Madera de cachemira · Ámbar",
 "fondo": "Oud · Musgo · Almizcle",
-"img": "img/by-drew.webp"
+"img": "img/by-drew.webp",
+"dianoche": 0.5
 },
 {
 "id": "by-llermo",
@@ -2114,7 +2205,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Café · Ruibarbo · Mandarina · Cardamomo",
 "corazon": "Mango · Ámbar · Jengibre",
 "fondo": "Ámbar gris · Melocotón · Vetiver",
-"img": "img/by-llermo.webp"
+"img": "img/by-llermo.webp",
+"dianoche": 0.6
 },
 {
 "id": "terren",
@@ -2137,7 +2229,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Toronja · Lima · Limón",
 "corazon": "Pimienta blanca",
 "fondo": "Maderas · Ámbar",
-"img": "img/terren.webp"
+"img": "img/terren.webp",
+"dianoche": 0.17
 },
 {
 "id": "starry-nights",
@@ -2160,7 +2253,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Rosa · Oud · Ámbar",
 "corazon": "Vainilla · Azafrán",
 "fondo": "Maderas preciosas · Ámbar · Incienso",
-"img": "img/starry-nights.webp"
+"img": "img/starry-nights.webp",
+"dianoche": 0.85
 },
 {
 "id": "arabians-tonka",
@@ -2183,7 +2277,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Dulce · Avainillado · Ámbar",
 "corazon": "Oud · Especias",
 "fondo": "Tonka · Maderas preciosas · Resinas",
-"img": "img/arabians-tonka.webp"
+"img": "img/arabians-tonka.webp",
+"dianoche": 0.86
 },
 {
 "id": "intense-roses-musk",
@@ -2206,7 +2301,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Rosa · Pachulí · Ámbar",
 "corazon": "Cedro · Rosa · Bergamota",
 "fondo": "Almizcle · Oud · Ámbar",
-"img": "img/intense-roses-musk.webp"
+"img": "img/intense-roses-musk.webp",
+"dianoche": 0.72
 },
 {
 "id": "cash-flower",
@@ -2229,7 +2325,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pétalos de rosa · Pimienta rosa · Cachemira",
 "corazon": "Peonía · Jazmín · Sándalo",
 "fondo": "Ámbar · Almizcle · Vainilla",
-"img": "img/cash-flower.webp"
+"img": "img/cash-flower.webp",
+"dianoche": 0.45
 },
 {
 "id": "pomegranoudh",
@@ -2252,7 +2349,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Granada · Frutos rojos · Oud",
 "corazon": "Pachulí · Rosa · Vainilla",
 "fondo": "Oud · Ámbar · Sándalo",
-"img": "img/pomegranoudh.webp"
+"img": "img/pomegranoudh.webp",
+"dianoche": 0.76
 },
 {
 "id": "passionfroudh",
@@ -2275,7 +2373,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña · Maracuyá · Ruibarbo",
 "corazon": "Jazmín · Ámbar · Akigalawood",
 "fondo": "Oud · Cuero · Almizcle",
-"img": "img/passionfroudh.webp"
+"img": "img/passionfroudh.webp",
+"dianoche": 0.64
 },
 {
 "id": "sugardaddy",
@@ -2298,7 +2397,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mandarina · Bergamota · Neroli",
 "corazon": "Caramelo · Tonka · Canela",
 "fondo": "Vainilla · Cachemira · Pachulí",
-"img": "img/sugardaddy.webp"
+"img": "img/sugardaddy.webp",
+"dianoche": 0.68
 },
 {
 "id": "ambrosia",
@@ -2321,7 +2421,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Azafrán · Naranja · Pimienta rosa",
 "corazon": "Rosa · Cedro · Oud",
 "fondo": "Ámbar · Almizcle · Incienso",
-"img": "img/ambrosia.webp"
+"img": "img/ambrosia.webp",
+"dianoche": 0.75
 },
 {
 "id": "amida",
@@ -2344,7 +2445,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lichi · Durazno · Bergamota · Jazmín",
 "corazon": "Peonía · Flor de durazno · Sándalo",
 "fondo": "Vainilla · Ámbar · Almizcle",
-"img": "img/amida.webp"
+"img": "img/amida.webp",
+"dianoche": 0.35
 },
 {
 "id": "apolo",
@@ -2367,7 +2469,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Geranio · Avellana",
 "corazon": "Cedro",
 "fondo": "Caramelo",
-"img": "img/apolo.webp"
+"img": "img/apolo.webp",
+"dianoche": 0.62
 },
 {
 "id": "hela",
@@ -2390,7 +2493,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cereza · Pimienta",
 "corazon": "Coñac",
 "fondo": "Té negro",
-"img": "img/hela.webp"
+"img": "img/hela.webp",
+"dianoche": 0.78
 },
 {
 "id": "join-the-club-torino21",
@@ -2413,7 +2517,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Menta · Limón · Albahaca",
 "corazon": "Grosella negra · Lavanda · Jazmín",
 "fondo": "Verbena · Almizcle",
-"img": "img/join-the-club-torino21.webp"
+"img": "img/join-the-club-torino21.webp",
+"dianoche": 0.15
 },
 {
 "id": "erba-pura",
@@ -2436,7 +2541,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Limón · Bergamota · Naranja siciliana",
 "corazon": "Frutas mediterráneas",
 "fondo": "Ámbar · Vainilla · Almizcle blanco",
-"img": "img/erba-pura.webp"
+"img": "img/erba-pura.webp",
+"dianoche": 0.4
 },
 {
 "id": "baccarat-rouge-540",
@@ -2459,7 +2565,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Jazmín · Azafrán",
 "corazon": "Acorde amaderado",
 "fondo": "Ámbar · Ambroxan",
-"img": "img/baccarat-rouge-540.webp"
+"img": "img/baccarat-rouge-540.webp",
+"dianoche": 0.7
 },
 {
 "id": "summer-hammer",
@@ -2482,7 +2589,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mango · Piña · Coco",
 "corazon": "Leche de coco · Notas marinas · Flores blancas",
 "fondo": "Vetiver · Almizcle · Sándalo",
-"img": "img/summer-hammer.webp"
+"img": "img/summer-hammer.webp",
+"dianoche": 0.15
 },
 {
 "id": "instant-crush",
@@ -2505,7 +2613,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Cítricos · Azafrán · Jengibre",
 "corazon": "Rosa · Jazmín · Ámbar",
 "fondo": "Sándalo · Vainilla · Almizcle",
-"img": "img/instant-crush.webp"
+"img": "img/instant-crush.webp",
+"dianoche": 0.72
 },
 {
 "id": "cloud-pink",
@@ -2528,7 +2637,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Coco · Frambuesa · Pera",
 "corazon": "Praliné · Rosa · Grosella",
 "fondo": "Almizcle · Vainilla · Maderas cremosas",
-"img": "img/cloud-pink.webp"
+"img": "img/cloud-pink.webp",
+"dianoche": 0.4
 },
 {
 "id": "thank-u-next-2-0",
@@ -2551,7 +2661,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Fresa · Pera · Flor de cerezo",
 "corazon": "Almizcle · Rosa · Vainilla",
 "fondo": "Ámbar · Cashmeran · Sándalo",
-"img": "img/thank-u-next-2-0.webp"
+"img": "img/thank-u-next-2-0.webp",
+"dianoche": 0.25
 },
 {
 "id": "good-girl",
@@ -2574,7 +2685,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Almendra · Jazmín · Nardo",
 "corazon": "Haba tonka · Cacao · Flor blanca",
 "fondo": "Ámbar · Vainilla · Sándalo",
-"img": "img/good-girl.webp"
+"img": "img/good-girl.webp",
+"dianoche": 0.8
 },
 {
 "id": "la-bomba",
@@ -2597,7 +2709,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mandarina · Frambuesa · Peonía",
 "corazon": "Vainilla · Jazmín · Rosa",
 "fondo": "Sándalo · Almizcle · Ámbar",
-"img": "img/la-bomba.webp"
+"img": "img/la-bomba.webp",
+"dianoche": 0.52
 },
 {
 "id": "bad-boy-elixir",
@@ -2620,7 +2733,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Salvia · Lavanda",
 "corazon": "Cuero · Iris",
 "fondo": "Cedro · Olíbano",
-"img": "img/bad-boy-elixir.webp"
+"img": "img/bad-boy-elixir.webp",
+"dianoche": 0.82
 },
 {
 "id": "bright-crystal",
@@ -2643,7 +2757,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Florales · Cítrico · Granada",
 "corazon": "Peonía · Loto · Magnolia",
 "fondo": "Almizcle · Maderas cremosas · Ámbar",
-"img": "img/bright-crystal.webp"
+"img": "img/bright-crystal.webp",
+"dianoche": 0.23
 },
 {
 "id": "toy-2-pearl",
@@ -2666,7 +2781,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pera · Jazmín · Pimienta rosa",
 "corazon": "Almizcle · Peonía · Fresia",
 "fondo": "Ámbar · Sándalo · Vainilla",
-"img": "img/toy-2-pearl.webp"
+"img": "img/toy-2-pearl.webp",
+"dianoche": 0.3
 },
 {
 "id": "myslf-l-absolu",
@@ -2699,7 +2815,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "ml": 100,
 "precio": 670000
 }
-]
+],
+"dianoche": 0.62
 },
 {
 "id": "myslf",
@@ -2722,7 +2839,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Flor de azahar · Pimienta negra",
 "corazon": "Lavanda · Geranio · Salvia",
 "fondo": "Maderas ambaradas · Pachulí · Almizcle",
-"img": "img/myslf.webp"
+"img": "img/myslf.webp",
+"dianoche": 0.32
 },
 {
 "id": "explorer",
@@ -2745,7 +2863,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota · Pachulí · Haba tonka",
 "corazon": "Cuero · Vetiver · Ámbar",
 "fondo": "",
-"img": "img/explorer.webp"
+"img": "img/explorer.webp",
+"dianoche": 0.4
 },
 {
 "id": "le-male-elixir",
@@ -2768,7 +2887,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Menta",
 "corazon": "Vainilla · Benjuí",
 "fondo": "Miel · Haba tonka · Tabaco",
-"img": "img/le-male-elixir.webp"
+"img": "img/le-male-elixir.webp",
+"dianoche": 0.86
 },
 {
 "id": "le-beau",
@@ -2791,7 +2911,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Bergamota",
 "corazon": "Coco",
 "fondo": "Haba tonka",
-"img": "img/le-beau.webp"
+"img": "img/le-beau.webp",
+"dianoche": 0.25
 },
 {
 "id": "le-beau-le-parfum",
@@ -2814,7 +2935,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña · Iris · Jengibre",
 "corazon": "Coco · Maderas",
 "fondo": "Tonka · Sándalo · Ámbar",
-"img": "img/le-beau-le-parfum.webp"
+"img": "img/le-beau-le-parfum.webp",
+"dianoche": 0.7
 },
 {
 "id": "le-beau-paradise-garden",
@@ -2837,7 +2959,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Agua de coco · Jengibre · Menta",
 "corazon": "Higo verde",
 "fondo": "Sándalo · Tonka",
-"img": "img/le-beau-paradise-garden.webp"
+"img": "img/le-beau-paradise-garden.webp",
+"dianoche": 0.2
 },
 {
 "id": "scandal",
@@ -2860,7 +2983,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Mandarina sanguina",
 "corazon": "Miel · Gardenia · Azahar",
 "fondo": "Cera de abejas · Caramelo · Pachulí",
-"img": "img/scandal.webp"
+"img": "img/scandal.webp",
+"dianoche": 0.76
 },
 {
 "id": "uomo-born-in-roma-intense",
@@ -2883,7 +3007,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Vainilla · Notas aromáticas",
 "corazon": "Iris · Salvia · Geranio",
 "fondo": "Vainilla · Cuero · Vetiver",
-"img": "img/uomo-born-in-roma-intense.webp"
+"img": "img/uomo-born-in-roma-intense.webp",
+"dianoche": 0.78
 },
 {
 "id": "donna-born-in-roma-intense",
@@ -2906,7 +3031,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Vainilla",
 "corazon": "Jazmín",
 "fondo": "Benjuí",
-"img": "img/donna-born-in-roma-intense.webp"
+"img": "img/donna-born-in-roma-intense.webp",
+"dianoche": 0.78
 },
 {
 "id": "ghetto",
@@ -2929,7 +3055,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pomelo · Bergamota · Naranja · Grosella negra",
 "corazon": "Jazmín · Rosa · Geranio · Café · Cuero · Nuez moscada",
 "fondo": "Vainilla · Pachulí · Caramelo · Ámbar · Roble · Vetiver · Tabaco",
-"img": "img/ghetto.webp"
+"img": "img/ghetto.webp",
+"dianoche": 0.77
 },
 {
 "id": "her",
@@ -2952,7 +3079,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Grosella negra · Arándano · Frambuesa",
 "corazon": "Jazmín · Violeta",
 "fondo": "Maderas blancas · Almizcle · Ámbar",
-"img": "img/her.webp"
+"img": "img/her.webp",
+"dianoche": 0.3
 },
 {
 "id": "goddess",
@@ -2975,7 +3103,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Jengibre",
 "corazon": "Cacao",
 "fondo": "Vainilla",
-"img": "img/goddess.webp"
+"img": "img/goddess.webp",
+"dianoche": 0.5
 },
 {
 "id": "stronger-with-you-intensely",
@@ -2998,7 +3127,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Pimienta rosa · Enebro · Violeta",
 "corazon": "Lavanda · Salvia · Canela",
 "fondo": "Castaña · Vainilla · Gamuza",
-"img": "img/stronger-with-you-intensely.webp"
+"img": "img/stronger-with-you-intensely.webp",
+"dianoche": 0.81
 },
 {
 "id": "terre-d-hermes",
@@ -3021,7 +3151,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Naranja · Toronja · Pimienta",
 "corazon": "Geranio · Pedernal",
 "fondo": "Vetiver · Cedro · Pachulí",
-"img": "img/terre-d-hermes.webp"
+"img": "img/terre-d-hermes.webp",
+"dianoche": 0.3
 },
 {
 "id": "invictus-victory-elixir",
@@ -3044,7 +3175,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Cardamomo · Pimienta negra",
 "corazon": "Incienso · Pachulí",
 "fondo": "Vainilla · Tonka",
-"img": "img/invictus-victory-elixir.webp"
+"img": "img/invictus-victory-elixir.webp",
+"dianoche": 0.82
 },
 {
 "id": "1-million-black",
@@ -3067,7 +3199,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Piña asada · Naranja sanguina",
 "corazon": "Vainilla",
 "fondo": "Maderas de ébano",
-"img": "img/1-million-black.webp"
+"img": "img/1-million-black.webp",
+"dianoche": 0.78
 },
 {
 "id": "luna-rossa",
@@ -3090,7 +3223,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Lavanda · Naranja amarga",
 "corazon": "Menta · Salvia",
 "fondo": "Ambroxan · Ambreta",
-"img": "img/luna-rossa.webp"
+"img": "img/luna-rossa.webp",
+"dianoche": 0.25
 },
 {
 "id": "l-eau-d-issey-pour-homme-intense",
@@ -3113,7 +3247,8 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "salida": "Yuzu · Bergamota · Mandarina",
 "corazon": "Cardamomo · Canela · Nuez moscada",
 "fondo": "Incienso · Ámbar gris · Benjuí",
-"img": "img/l-eau-d-issey-pour-homme-intense.webp"
+"img": "img/l-eau-d-issey-pour-homme-intense.webp",
+"dianoche": 0.6
 },
 {
 "id": "set-emerald",
