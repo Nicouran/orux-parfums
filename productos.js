@@ -967,7 +967,7 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "casa": "Bharara",
 "categoria": "arabes",
 "genero": "H",
-"tipo": "Eau de Parfum",
+"tipo": "Parfum",
 "ml": 100,
 "precio": 360000,
 "decant5": 30000,
@@ -978,11 +978,11 @@ window.ORUX_CATALOGO = { actualizado: "Noviembre 2026", productos: [
 "Oficina",
 "Viaje"
 ],
-"salida": "Té negro · Higo · Romero",
-"corazon": "Ambreta · Pimienta negra · Ciprés",
-"fondo": "Cedro · Pachulí · Vetiver",
+"salida": "Naranja · Bergamota · Limón",
+"corazon": "Notas afrutadas",
+"fondo": "Vainilla · Almizcle blanco · Ámbar",
 "img": "img/king.webp",
-"dianoche": 0.45
+"dianoche": 0.5
 },
 {
 "id": "hawas-tropical",
